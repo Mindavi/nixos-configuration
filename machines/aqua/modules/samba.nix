@@ -80,6 +80,7 @@
   # https://github.com/Mic92/dotfiles/blob/8ad994257abd78b940f67593b8500a1c6649c0d7/nixosModules/samba-movieshare.nix#L52C3-L58
   # Some other people also seem to use activation scripts, but this seems more logical to me.
   # Also, how does one get their hands on a smbpasswd file without running a whole samba install before?
+  # Note: to list users, use `sudo pdbedit -L -v`
   systemd.services.samba-smbd.postStart =
     let
       gedeeld_samba = config.sops.secrets."samba/gedeeld".path;
