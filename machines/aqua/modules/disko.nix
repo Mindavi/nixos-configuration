@@ -95,6 +95,7 @@
             mountpoint = "/storage/documents";
           };
           # For applications that require a lot of storage but where backing up is less important.
+          # Or for big media files that don't require backups in the same way documents do.
           "storage/apps" = {
             type = "zfs_fs";
             options.mountpoint = "legacy";
