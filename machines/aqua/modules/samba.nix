@@ -17,20 +17,10 @@
         #"server min protocol" = "SMB3_00";
         "log level" = "3 auth_audit:3";
       };
-      family_documents = {
-        path = "/storage/documents/samba/family_documents";
-        "read only" = false;
-        browseable = "yes";
-        "guest ok" = "no";
-        comment = "Opslag voor gezin";
-        "valid users" = "gedeeld rick";
-        "force user" = "gedeeld";
-        "force group" = "gedeeld";
-      };
       shared_documents = {
         path = "/storage/documents/samba/shared_documents";
         "read only" = false;
-        browseable = "no";
+        browseable = "yes";
         "guest ok" = "no";
         comment = "Gedeelde documenten en bestanden";
         "valid users" = "gedeeld rick";
@@ -40,7 +30,7 @@
       private_documents = {
         path = "/storage/documents/samba/rick_documents";
         "read only" = false;
-        browseable = "no";
+        browseable = "yes";
         "guest ok" = "no";
         comment = "Persoonlijke documenten en bestanden";
         "valid users" = "rick";
