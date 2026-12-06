@@ -1,7 +1,7 @@
 { pkgs, config, ... }:
 {
   services.immich = {
-    enable = true;
+    enable = false;
     port = 2283;
     user = "immich";
     group = "gedeeld";
@@ -15,7 +15,7 @@
       enable = true;
     };
     machine-learning.enable = true;
-    mediaLocation = "/storage/documents/samba/shared_documents/Fotos";
+    mediaLocation = "/storage/documents/immich/Fotos";
   };
   # For now set this to disabled.
   services.redis.vmOverCommit = false;
