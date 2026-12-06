@@ -1,7 +1,7 @@
 { pkgs, config, ... }:
 {
   services.immich = {
-    enable = false;
+    enable = true;
     port = 2283;
     user = "immich";
     group = "gedeeld";
