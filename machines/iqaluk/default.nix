@@ -17,6 +17,7 @@
     ./modules/impermanence.nix
     ./modules/network.nix
     ./modules/nix.nix
+    ./modules/pam.nix
     ./modules/postgres.nix
     ./modules/printer-scanner.nix
     ./modules/prometheus.nix
