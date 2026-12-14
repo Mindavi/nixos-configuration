@@ -105,4 +105,7 @@
       };
     };
   };
+  fileSystems."/boot" = {
+    options =  [ "umask=0077" ];
+  };
 }
