@@ -70,6 +70,12 @@
     "vm.overcommit_memory" = "0";
   };
 
+  # Prevent bootctl warnings about the seed being world-readable.
+  # See also https://github.com/NixOS/nixpkgs/issues/279362
+  fileSystems."/boot" = {
+    options =  [ "umask=0077" ];
+  };
+
   hardware.cpu.intel.updateMicrocode = true;
 
   time.timeZone = "Europe/Amsterdam";
