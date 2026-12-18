@@ -14,6 +14,7 @@
     ./modules/disko.nix
     ./modules/fail2ban.nix
     ./modules/firewall.nix
+    ./modules/harmonia.nix
     ./modules/impermanence.nix
     ./modules/network.nix
     ./modules/nix.nix
