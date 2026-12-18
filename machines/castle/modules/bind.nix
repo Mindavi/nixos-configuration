@@ -33,8 +33,6 @@ in
     listenOn = [ "any" ];
     listenOnIpv6 = [ "any" ];
 
-    # TODO(Mindavi): enable logging
-
     cacheNetworks = allowedNetworks;
 
     forwarders = [
