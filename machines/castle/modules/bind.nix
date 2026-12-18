@@ -40,7 +40,7 @@ in
     forwarders = [
       # Home router
       "192.168.1.1"
-      # TODO(Mindavi): IPv6 for home router.
+      "2a10:3781:5523::1"
       # AdGuard DNS
       "94.140.14.14"
       "94.140.15.15"
