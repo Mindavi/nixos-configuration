@@ -141,7 +141,7 @@ in
   systemd.services.bind.serviceConfig = {
     # For some reason, bind crashes on first startup.
     # To be done is figure out what the reason is and fix it better, but for now just allow a few restarts.
-    Restart = "on-failure";
+    # Note: Restart option is in nixpkgs now: https://github.com/NixOS/nixpkgs/pull/568072
     RestartSec = 15;
     RestartSteps = 5;
     RestartMaxDelaySec = "15min";
