@@ -21,6 +21,7 @@
     ./modules/prometheus.nix
     ./modules/sops.nix
     ./modules/ssh.nix
+    ./modules/traefik.nix
     ./modules/webdav.nix
     ./modules/wireguard.nix
     ../../modules/hydra.nix

@@ -76,7 +76,7 @@ in
           $TTL 2h
           $ORIGIN home.arpa.
           @               IN      SOA     ns1.home.arpa.   hostmaster.home.arpa. (
-                                          2026050601  ; serial number
+                                          2026121801  ; serial number
                                           3h          ; refresh
                                           15m         ; update retry
                                           3w          ; expiry
@@ -105,6 +105,7 @@ in
 
           nixos-asus      IN      AAAA    fd37:191a:d082:555::2
           castle          IN      AAAA    fd37:191a:d082:555::1d20:9486
+          nix-cache       IN      AAAA    fd37:191a:d082:555::1d20:9486
 
           ; static DHCP lease
           slzb-06         IN      A       192.168.1.23
