@@ -32,6 +32,7 @@
     ./modules/sops.nix
     ./modules/spotifyd.nix
     ./modules/squeezelite.nix
+    ./modules/ssh.nix
     ./modules/syncthing.nix
     ./modules/traefik.nix
     ./modules/users.nix
@@ -74,8 +75,6 @@
   ];
 
   programs.bash.completion.enable = true;
-
-  services.openssh.enable = true;
 
   services.btrfs.autoScrub = {
     enable = true;
