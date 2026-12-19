@@ -131,8 +131,8 @@ in
         ];
         file = pkgs.fetchurl {
           # https://github.com/hagezi/dns-blocklists
-          url = "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@37522026.278.34362/rpz/pro.txt";
-          hash = "sha256-8Uu0tT0wJ4th4Ehk/HQeqV+edGow26uhkybiB5gz77o=";
+          url = "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@37522026.353.29390/rpz/pro.txt";
+          hash = "sha256-ltB1sAmNETMris0Te5L7BMxBWgFrmuRLZ1EdSaP8zSs=";
         };
       };
     };
