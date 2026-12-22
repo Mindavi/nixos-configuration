@@ -5,6 +5,10 @@
 }:
 
 {
+  # For wireguard debugging.
+  boot.extraModprobeConfig = ''
+    options wireguard dyndbg
+  '';
   environment.systemPackages = with pkgs; [
     wireguard-tools
   ];
