@@ -12,8 +12,12 @@
       sandbox = true;
       max-jobs = 8;
       # since buildCores warns about non-reproducibility, I'll not touch it -- for now.
-      trusted-public-keys = [ "castle.home.arpa-1:56jtPXX83NGE4mqLMzshbAKmgTWl4bMo8TEKkSHxpnU=" ];
-      substituters = [ "http://nix-cache.home.arpa" ];
+      trusted-public-keys = [
+        #"castle.home.arpa-1:56jtPXX83NGE4mqLMzshbAKmgTWl4bMo8TEKkSHxpnU="
+      ];
+      substituters = [
+        #"http://nix-cache.home.arpa"
+      ];
     };
     extraOptions = ''
       experimental-features = nix-command flakes ca-derivations
