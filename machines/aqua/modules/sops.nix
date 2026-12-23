@@ -3,6 +3,9 @@
 {
   sops.defaultSopsFile = ../../../secrets/aqua.yaml;
   sops.secrets = {
+    "forgejo-admin-password" = {
+      owner = config.systemd.services.forgejo.serviceConfig.User;
+    };
     "grafana/secret_key" = {
       owner = config.systemd.services.grafana.serviceConfig.User;
     };
