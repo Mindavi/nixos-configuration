@@ -17,6 +17,7 @@
     ./modules/fail2ban.nix
     ./modules/firewall.nix
     ./modules/grafana.nix
+    ./modules/git-host.nix
     ./modules/home-assistant
     ./modules/immich.nix
     ./modules/llm.nix

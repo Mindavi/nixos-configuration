@@ -41,6 +41,19 @@ in
           "::1"
         ];
 
+        ### Forgejo
+        routers.forgejo = {
+          rule = "Host(`git.home.arpa`)";
+          service = "forgejo";
+        };
+        services.forgejo = {
+          loadBalancer.servers = [
+            {
+              url = "http://localhost:${toString config.services.forgejo.settings.server.HTTP_PORT}";
+            }
+          ];
+        };
+
         ### Home assistant
         routers.homeassistant = {
           # Home assistant doesn't support routing using a subpath.
