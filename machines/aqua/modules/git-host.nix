@@ -25,7 +25,7 @@
   sops.secrets.forgejo-admin-password.owner = "forgejo";
   systemd.services.forgejo.preStart =
     let
-      adminCmd = "${lib.getExe cfg.package} admin user";
+      adminCmd = "${lib.getExe config.services.forgejo.package} admin user";
       pwd = config.sops.secrets.forgejo-admin-password;
       user = "rick";
     in
