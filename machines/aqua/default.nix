@@ -22,6 +22,7 @@
     ./modules/llm.nix
     ./modules/mosquitto.nix
     ./modules/music-assistant.nix
+    ./modules/nat64.nix
     ./modules/network.nix
     ./modules/nix.nix
     #./modules/owncast.nix
