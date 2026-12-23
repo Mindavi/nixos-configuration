@@ -76,7 +76,7 @@ in
           $TTL 2h
           $ORIGIN home.arpa.
           @               IN      SOA     ns1.home.arpa.   hostmaster.home.arpa. (
-                                          2026121801  ; serial number
+                                          2026122301  ; serial number
                                           3h          ; refresh
                                           15m         ; update retry
                                           3w          ; expiry
@@ -90,6 +90,7 @@ in
           aqua            IN      AAAA    fd37:191a:d082:555::1
           calendar        IN      AAAA    fd37:191a:d082:555::1
           dashboard       IN      AAAA    fd37:191a:d082:555::1
+          git             IN      AAAA    fd37:191a:d082:555::1
           grafana         IN      AAAA    fd37:191a:d082:555::1
           hass            IN      AAAA    fd37:191a:d082:555::1
           hass-local      IN      AAAA    2a10:3781:5523:0:aaa1:59ff:fe2f:c49c
