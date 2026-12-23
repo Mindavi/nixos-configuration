@@ -63,7 +63,8 @@ in
         };
 
         routers.homeassistant_prometheus = {
-          rule = "PathPrefix(`/api/prometheus`)";
+          # Prometheus itself also contains the /api/prometheus endpoint. Make sure it only uses this endpoint for scraping hass data.
+          rule = "Path(`/api/prometheus`) && Host(`aqua`)";
           service = "homeassistant";
           middlewares = [
             "localhost-allowlist"
