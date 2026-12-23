@@ -2,8 +2,10 @@
 
 {
   services.forgejo = {
-    enable = true;
+    enable = false;
     database.type = "postgres";
+    # TODO(Mindavi): consider moving to /storage somewhere.
+    stateDir = "/var/lib/forgejo";
     lfs.enable = false;
     settings = {
       server = {
